@@ -1,0 +1,21 @@
+ВАЖНО ПРО LIQUID GLASS KIT
+
+Твой liquid-glass-kit — это React / web-компоненты (TSX + CSS + JS).
+Aliucord / Discord Android — нативный Android (Kotlin + XML views) + Flutter installer.
+
+Прямая интеграция Kit невозможна:
+- Нет React-рантайма в Discord-клиенте
+- Нет DOM / CSS blur в том виде, как в web
+- Кастомные glass-эффекты на Android требуют BlurView / RenderEffect / custom Canvas, это отдельная большая работа
+
+Что сделано в этом проекте:
+1. Полное переименование Aliucord → WoreCord (пакеты, имена, лейблы, модули)
+2. Новая иконка приложения (твоё фото с улучшенным качеством) во всех плотностях
+3. Сохранена оригинальная архитектура и функциональность
+
+Для полной Liquid Glass UI нужна отдельная разработка кастомных Android-компонентов (не web-kit).
+
+Сборка:
+- Это Gradle/Flutter проект. Apktool M работает с готовыми APK (smali), а не с исходниками.
+- Чтобы получить APK: нужен Android SDK + Flutter SDK, затем ./gradlew или flutter build.
+- Либо возьми готовый Discord APK + используй WoreCord installer после сборки.
