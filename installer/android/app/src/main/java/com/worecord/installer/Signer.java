@@ -5,7 +5,7 @@
 
 package com.worecord.installer;
 
-import com.worecord.libzip.Zip;
+import com.aliucord.libzip.Zip;
 
 import org.bouncycastle.asn1.x500.X500Name;
 import org.bouncycastle.asn1.x509.SubjectPublicKeyInfo;

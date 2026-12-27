@@ -18,7 +18,7 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.core.content.FileProvider;
 
-import com.worecord.libzip.Zip;
+import com.aliucord.libzip.Zip;
 
 import java.io.File;
 import java.util.*;

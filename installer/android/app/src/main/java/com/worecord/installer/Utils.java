@@ -15,7 +15,7 @@ import android.graphics.drawable.Drawable;
 import android.os.Build;
 import android.util.Base64;
 
-import com.worecord.libzip.Zip;
+import com.aliucord.libzip.Zip;
 
 import java.io.*;
 import java.nio.channels.FileChannel;
