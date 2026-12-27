@@ -1,8 +1,0 @@
-blank_issues_enabled: false
-contact_links:
-  - name: Plugin Request
-    url: https://github.com/WoreCord/plugin-requests/issues/new?template=plugin_request.yml
-    about: Create a plugin request for a feature that should not be built into WoreCord by default.
-  - name: WoreCord Support Server
-    url: https://discord.gg/EsNDvBaHVU
-    about: If you need help regarding WoreCord or plugins for WoreCord, please join our support server.
